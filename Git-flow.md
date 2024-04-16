@@ -1,3 +1,4 @@
+- No fast forward (--n--ff)
  cambiar la rma prinicpal a develop
 
 commmit titulo y descripción. titulo no mas de 15 letras
