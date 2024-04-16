@@ -1,4 +1,6 @@
 -politicas ramas y nombres de ramas
+eliminar rama merge desde configuración
+nopush directos a als Omas develop main
 
 - No fast forward (--n--ff)
  cambiar la rma prinicpal a develop
