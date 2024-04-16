@@ -1,4 +1,5 @@
--politicas
+-politicas ramas y nombres de ramas
+
 - No fast forward (--n--ff)
  cambiar la rma prinicpal a develop
 
