@@ -1,3 +1,5 @@
+ cambiar la rma prinicpal a develop
+
 commmit titulo y descripción. titulo no mas de 15 letras
 
 ![Diagrama --- Git flow ](https://storagecibercont01.sfo2.digitaloceanspaces.com/Intel-IT/GitHub/04%20Hotfix%20branches.svg)
