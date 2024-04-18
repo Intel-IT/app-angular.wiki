@@ -2,16 +2,9 @@
 
 * [Home](https://github.com/Intel-IT/app-angular/wiki)
 * ### Metodologías ###
-1. asd
-2. asdas
-3. 12312
-* * 1. 1. *[Home](https://github.com/Netflix/Hystrix/wiki)
-> *[Home](https://github.com/Netflix/Hystrix/wiki)
-> *[Home](https://github.com/Netflix/Hystrix/wiki)
-> *[Home](https://github.com/Netflix/Hystrix/wiki)
-> *[Home](https://github.com/Netflix/Hystrix/wiki)
-> *[Home](https://github.com/Netflix/Hystrix/wiki)
-> *[Home](https://github.com/Netflix/Hystrix/wiki)
+> [Home](https://github.com/Netflix/Hystrix/wiki)
+> [Home](https://github.com/Netflix/Hystrix/wiki)
+> [Home](https://github.com/Netflix/Hystrix/wiki)
 
 
 
