@@ -1,5 +1,5 @@
 # Tabla de contenido
-> * [Home](https://github.com/Netflix/Hystrix/wiki)
+> * [Home](https://github.com/Intel-IT/app-angular/wiki)
 
 > * [Home](https://github.com/Netflix/Hystrix/wiki)
 > * [Home](https://github.com/Netflix/Hystrix/wiki)
