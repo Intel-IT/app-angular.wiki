@@ -10,6 +10,29 @@
 > [Home](https://github.com/Netflix/Hystrix/wiki) <br>
 
 ***
+* ### Metodologías ###
 
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+
+***
+* ### Metodologías ###
+
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+
+***
+* ### Metodologías ###
+
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+> [Home](https://github.com/Netflix/Hystrix/wiki) <br>
+
+***
 
 
