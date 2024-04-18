@@ -2,15 +2,15 @@
 
 * [Home](https://github.com/Intel-IT/app-angular/wiki)
 * ### Metodologías ###
-> [Home](https://github.com/Netflix/Hystrix/wiki)
-> [Home](https://github.com/Netflix/Hystrix/wiki)
-> [Home](https://github.com/Netflix/Hystrix/wiki)
-> [Home](https://github.com/Netflix/Hystrix/wiki)
-> [Home](https://github.com/Netflix/Hystrix/wiki)
-> [Home](https://github.com/Netflix/Hystrix/wiki)
-> [Home](https://github.com/Netflix/Hystrix/wiki)
-> [Home](https://github.com/Netflix/Hystrix/wiki)
-> [Home](https://github.com/Netflix/Hystrix/wiki)
+ > [Home](https://github.com/Netflix/Hystrix/wiki)
+ > [Home](https://github.com/Netflix/Hystrix/wiki)
+ > [Home](https://github.com/Netflix/Hystrix/wiki)
+ > [Home](https://github.com/Netflix/Hystrix/wiki)
+ > [Home](https://github.com/Netflix/Hystrix/wiki)
+ > [Home](https://github.com/Netflix/Hystrix/wiki)
+ > [Home](https://github.com/Netflix/Hystrix/wiki)
+ > [Home](https://github.com/Netflix/Hystrix/wiki)
+ > [Home](https://github.com/Netflix/Hystrix/wiki)
 
 
 * [Home](https://github.com/Netflix/Hystrix/wiki)
