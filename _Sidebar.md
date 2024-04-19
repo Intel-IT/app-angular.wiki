@@ -17,5 +17,5 @@
 
 
 
-<a href="https://en.bem.info/methodology/quick-start/" target="_blank">BEM - oficial</a>
+<a href="https://en.bem.info/methodology/quick-start/" target="blank">BEM - oficial</a>
 
