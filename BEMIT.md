@@ -1,6 +1,4 @@
 
-Give developers more knowledge about how the classes behave in a non-relative sense: BEM + ITCSS = BEMIT
-
 - [More Transparent UI Code with Namespaces](http://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/)
 - [BEMIT: Taking the BEM Naming Convention a Step Further](http://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/)
 
