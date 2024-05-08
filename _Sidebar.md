@@ -14,7 +14,7 @@
 > <a href="https://github.com/Skeyss/bem-ejemplo?tab=readme-ov-file" target="_blank">BEM - ejemplo</a><BR>
 > [ITCSS](https://storagecibercont01.sfo2.digitaloceanspaces.com/Intel-IT/GitHub/Cheatsheet+-+ITCSS.svg) <br>
 > [Normalize.css](https://necolas.github.io/normalize.css/) <br>
-
+> [Box-sizing](https://www.paulirish.com/2012/box-sizing-border-box-ftw/) <br>
 
 
 
